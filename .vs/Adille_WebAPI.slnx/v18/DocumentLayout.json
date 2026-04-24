@@ -1,0 +1,282 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|c:\\users\\charlene\\onedrive\\documents\\3rd year - 2nd sem\\7 - itelect3 intech\\adille_webapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|solutionrelative:controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|c:\\users\\charlene\\onedrive\\documents\\3rd year - 2nd sem\\7 - itelect3 intech\\adille_webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|c:\\users\\charlene\\onedrive\\documents\\3rd year - 2nd sem\\7 - itelect3 intech\\adille_webapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|solutionrelative:controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|c:\\users\\charlene\\onedrive\\documents\\3rd year - 2nd sem\\7 - itelect3 intech\\adille_webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|c:\\users\\charlene\\onedrive\\documents\\3rd year - 2nd sem\\7 - itelect3 intech\\adille_webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|c:\\users\\charlene\\onedrive\\documents\\3rd year - 2nd sem\\7 - itelect3 intech\\adille_webapi\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|solutionrelative:controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|c:\\users\\charlene\\onedrive\\documents\\3rd year - 2nd sem\\7 - itelect3 intech\\adille_webapi\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|solutionrelative:models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|c:\\users\\charlene\\onedrive\\documents\\3rd year - 2nd sem\\7 - itelect3 intech\\adille_webapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|c:\\users\\charlene\\onedrive\\documents\\3rd year - 2nd sem\\7 - itelect3 intech\\adille_webapi\\controllers\\suppliercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|solutionrelative:controllers\\suppliercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|c:\\users\\charlene\\onedrive\\documents\\3rd year - 2nd sem\\7 - itelect3 intech\\adille_webapi\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|c:\\users\\charlene\\onedrive\\documents\\3rd year - 2nd sem\\7 - itelect3 intech\\adille_webapi\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|solutionrelative:models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|c:\\users\\charlene\\onedrive\\documents\\3rd year - 2nd sem\\7 - itelect3 intech\\adille_webapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|c:\\users\\charlene\\onedrive\\documents\\3rd year - 2nd sem\\7 - itelect3 intech\\adille_webapi\\adille_webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|solutionrelative:adille_webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|c:\\users\\charlene\\onedrive\\documents\\3rd year - 2nd sem\\7 - itelect3 intech\\adille_webapi\\adille_webapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{4F253A83-7CBA-46DD-B13B-A8EB433BF49C}|Adille_WebAPI.csproj|solutionrelative:adille_webapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 581,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T13:04:15.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-24T13:31:34.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAADwv0wAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T13:13:43.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAB8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-24T13:04:35.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T13:18:51.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T13:14:58.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Models\\Supplier.cs",
+              "RelativeDocumentMoniker": "Models\\Supplier.cs",
+              "ToolTip": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Models\\Supplier.cs",
+              "RelativeToolTip": "Models\\Supplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T13:13:00.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T13:12:37.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SupplierController.cs",
+              "DocumentMoniker": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Controllers\\SupplierController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SupplierController.cs",
+              "ToolTip": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Controllers\\SupplierController.cs",
+              "RelativeToolTip": "Controllers\\SupplierController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T13:14:23.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T12:58:59.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Models\\Customer.cs",
+              "RelativeToolTip": "Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T13:00:08.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicationDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Data\\ApplicationDBContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDBContext.cs",
+              "ToolTip": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Data\\ApplicationDBContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T13:18:08.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Adille_WebAPI",
+              "DocumentMoniker": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Adille_WebAPI.csproj",
+              "RelativeDocumentMoniker": "Adille_WebAPI.csproj",
+              "ToolTip": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Adille_WebAPI.csproj",
+              "RelativeToolTip": "Adille_WebAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-24T13:17:27.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Adille_WebAPI.http",
+              "DocumentMoniker": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Adille_WebAPI.http",
+              "RelativeDocumentMoniker": "Adille_WebAPI.http",
+              "ToolTip": "C:\\Users\\Charlene\\OneDrive\\Documents\\3RD YEAR - 2ND SEM\\7 - ITELECT3 InTech\\Adille_WebAPI\\Adille_WebAPI.http",
+              "RelativeToolTip": "Adille_WebAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-04-24T13:11:20.801Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 100,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 119,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

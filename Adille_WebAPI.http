@@ -1,0 +1,6 @@
+@Adille_WebAPI_HostAddress = http://localhost:5143
+
+GET {{Adille_WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
